@@ -169,4 +169,7 @@ Slack Response
 ```
 
 ---
-*Generated: 2026-04-17 | Branch: gabryela-error-handling*
+High Level Design (HLD)
+
+
+<img width="1300" height="720" alt="image" src="https://github.com/user-attachments/assets/7d28b1eb-cb9b-42af-8faa-97c778cc8236" />
