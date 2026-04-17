@@ -171,5 +171,7 @@ Slack Response
 ---
 High Level Design (HLD)
 
+<img width="1300" height="740" alt="greenleaf_HLD_v2" src="https://github.com/user-attachments/assets/ac522ea7-5735-48f4-8b16-55d86265c82b" />
+
 
 <img width="1300" height="720" alt="image" src="https://github.com/user-attachments/assets/7d28b1eb-cb9b-42af-8faa-97c778cc8236" />
